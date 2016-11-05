@@ -2,7 +2,7 @@
 
 MoRFpred-plus is available as a standalone predictor written in C code and MATLAB (see terms and conditions for use). To download please click here.
 
-##**Installation**
+#**Installation**
 To install MoRFpred-plus on UNIX system
 
 -	Unpack:  tar -zxvf MPP.tar.gz
@@ -45,7 +45,7 @@ To use MoRFpred-plus, first all the required compilers and package mention above
 5.	Path to HHblits database (nr20_latest) must be adjusted
 6.	Path to save hmmprofile txt file  must be adjusted
 
-To run type:
+###To run type:
 
 sudo ./mp
 
