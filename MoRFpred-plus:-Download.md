@@ -1,4 +1,4 @@
-**MoRFpred-plus: Download**
+#**MoRFpred-plus: Download**
 
 MoRFpred-plus is available as a standalone predictor written in C code and MATLAB (see terms and conditions for use). To download please click here.
 
@@ -35,7 +35,7 @@ MoRFpred-plus require gawk to be installed.  Gawk can be installed on Ubuntu sys
 
 To use MoRFpred-plus, first all the required compilers and package mention above must be installed. Secondly, “properties.txt’ file in MPP directory must be edited as follows:
 
-1.Path to MATLAB must be adjusted
+1.      Path to MATLAB must be adjusted
 2.	Path to combine.m must be adjusted
 3.	Path to LibSVM MATLAB binaries must be adjusted
 4.	Path to query sequence txt file must be adjusted
