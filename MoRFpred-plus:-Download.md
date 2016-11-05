@@ -41,7 +41,7 @@ MoRFpred-plus require gawk to be installed.  Gawk can be installed on Ubuntu sys
 
 ##**Using MoRFpred-plus**
 
-To use MoRFpred-plus, first all the required compilers and package mention above must be installed. Secondly, “properties.txt’ file in MPP directory must be edited as follows:
+To use MoRFpred-plus, first all the required compilers and packages mention above must be installed. Secondly, “properties.txt’ file in MPP directory must be edited as follows:
 
 1.      Path to MATLAB must be adjusted
 2.	Path to combine.m must be adjusted
