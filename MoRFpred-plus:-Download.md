@@ -2,14 +2,16 @@
 
 MoRFpred-plus is available as a standalone predictor written in C code and MATLAB (see terms and conditions for use). To download please click here.
 
-**Installation**
+##**Installation**
 To install MoRFpred-plus on UNIX system
 
 -	Unpack:  tar -zxvf MPP.tar.gz
 -	cd MPP
 -	Compile: make
 
-**Installing the support packages**: MoRFpred-plus requires installation of HHblits and its databases, MATLAB , GAWK and other basic compilers:
+#**Installing the support packages**:
+
+ MoRFpred-plus requires installation of HHblits and its databases, MATLAB , GAWK and other basic compilers:
 
  **1**.Installing HHblits and its databases
 
@@ -31,7 +33,7 @@ LibSVM  MATLAB binaries are required to be built using make file and its path to
 
 MoRFpred-plus require gawk to be installed.  Gawk can be installed on Ubuntu system using command line: sudo apt-get install gawk
 
-**Using MoRFpred-plus**
+##**Using MoRFpred-plus**
 
 To use MoRFpred-plus, first all the required compilers and package mention above must be installed. Secondly, “properties.txt’ file in MPP directory must be edited as follows:
 
