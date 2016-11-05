@@ -23,7 +23,7 @@ To run MoRFpred-plus, HHblits software package requires nr20_latest database to 
 
 nr20_latest database is available at the download page : ftp://toolkit.genzentrum.lmu.de/HH-suite/databases/
 
-lternatively, uniprot20 database can be used available at download page: http://wwwuser.gwdg.de/%7Ecompbiol/data/hhsuite/databases/hhsuite_dbs/
+lternatively, uniprot20 database can be used, it is available at download page: http://wwwuser.gwdg.de/%7Ecompbiol/data/hhsuite/databases/hhsuite_dbs/
 
 Note: Extract the tar file and in “properties.txt’ file in MPP directory, line that identifies the directory path to HHblits database needs to be appropriately edited.
 
