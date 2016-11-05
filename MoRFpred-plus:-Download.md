@@ -1,6 +1,6 @@
 #**MoRFpred-plus: Download**
 
-MoRFpred-plus is available as a standalone predictor written in C code and MATLAB (see terms and conditions for use). To download please click here.
+MoRFpred-plus is available as a standalone predictor written in C code and MATLAB (see terms and conditions for use). To download .
 
 #**Installation**
 To install MoRFpred-plus on UNIX system
