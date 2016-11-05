@@ -1,12 +1,15 @@
-MoRFpred-plus: Download
+**MoRFpred-plus: Download**
+
 MoRFpred-plus is available as a standalone predictor written in C code and MATLAB (see terms and conditions for use). To download please click here.
-Installation
+
+**Installation**
 To install MoRFpred-plus on UNIX system
+
 -	Unpack:  tar -zxvf MPP.tar.gz
 -	cd MPP
 -	Compile: make
 
-Installing the support packages: MoRFpred-plus requires installation of HHblits and its databases, MATLAB , GAWK and other basic compilers:
+**Installing the support packages**: MoRFpred-plus requires installation of HHblits and its databases, MATLAB , GAWK and other basic compilers:
 1.	Installing HHblits and its databases
 HHblits can be installed using package HHsuite available at web link: https://toolkit.tuebingen.mpg.de/sections/search
 lternatively, HHblits can be installed on Ubuntu system using command line: sudo apt-get install hhsuite
@@ -19,7 +22,8 @@ MoRFpred-plus uses LibSVM tool (Chang and lin 2011)  for classification task, Li
 
 3.	Installing other compilers
 MoRFpred-plus require gawk to be installed.  Gawk can be installed on Ubuntu system using command line: sudo apt-get install gawk
-Using MoRFpred-plus
+
+**Using MoRFpred-plus**
 To use MoRFpred-plus, first all the required compilers and package mention above must be installed. Secondly, “properties.txt’ file in MPP directory must be edited as follows:
 1.	Path to MATLAB must be adjusted
 2.	Path to combine.m must be adjusted
@@ -27,6 +31,7 @@ To use MoRFpred-plus, first all the required compilers and package mention above
 4.	Path to query sequence txt file must be adjusted
 5.	Path to HHblits database (nr20_latest) must be adjusted
 6.	Path to save hmmprofile txt file  must be adjusted
+
 To run type sudo ./mp
 -	The input file demo_query_seq.txt file will be processed and results will be saved to scores.txt file
 
