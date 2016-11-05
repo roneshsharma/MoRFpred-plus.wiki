@@ -16,9 +16,12 @@ MoRFpred-plus requires installation of HHblits and its databases, MATLAB , GAWK 
 ### **1**.Installing HHblits and its databases
 
 HHblits can be installed using package HHsuite available at web link: https://toolkit.tuebingen.mpg.de/sections/search
+
 lternatively, HHblits can be installed on Ubuntu system using command line: sudo apt-get install hhsuite
 
-To run MoRFpred-plus, HHblits software package requires nr20_latest database to be installed. nr20_latest database is available at the download page : ftp://toolkit.genzentrum.lmu.de/HH-suite/databases/
+To run MoRFpred-plus, HHblits software package requires nr20_latest database to be installed. 
+
+nr20_latest database is available at the download page : ftp://toolkit.genzentrum.lmu.de/HH-suite/databases/
 
 Note: Extract the tar file and in “properties.txt’ file in MPP directory, line that identifies the directory path to HHblits database needs to be appropriately edited.
 
