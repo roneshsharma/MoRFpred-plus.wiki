@@ -49,5 +49,5 @@ To use MoRFpred-plus, first all the required compilers and package mention above
 
  type sudo ./mp
 
--	The input file demo_query_seq.txt file will be processed and results will be saved to scores.txt file
+-	The input file demo_query_seq.txt  will be processed and results will be saved to scores.txt file
 
