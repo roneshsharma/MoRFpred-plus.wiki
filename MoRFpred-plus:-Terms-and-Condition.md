@@ -8,6 +8,6 @@ For any inquiries, please contact Ronesh Sharma via sharmaronesh@yahoo.com
 
 #**Citation**
 
-Sharma, R., Bayarjargal, M., Tsunoda, T., Patil, A. and Sharma, A., MoRFPred-plus:Computational Identification of MoRFs in Protein Sequence vai incorporating physicochemical properties and HMM profiles, PLOS ONE, 2016 (To be Submitted).
+Sharma, R., Bayarjargal, M., Tsunoda, T., Patil, A. and Sharma, A., MoRFPred-plus:Computational Identification of MoRFs in Protein Sequence vai incorporating physicochemical properties and HMM profiles, 2017 (Submitted).
 
 Sharma, R., Kumar, S., Tsunoda, T., Patil, A. and Sharma, A., Predicting MoRFs in Protein Sequences using HMM Profiles, BMC Bioinformatics, 2016; 17 Suppl X, S14.
