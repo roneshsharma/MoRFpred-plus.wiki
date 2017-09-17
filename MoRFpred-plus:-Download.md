@@ -13,9 +13,9 @@ To install MoRFpred-plus on UNIX system
 
 #**Installing the support packages**:
 
-MoRFpred-plus requires installation of HHblits and its databases, MATLAB, GAWK and other basic compilers:
+MoRFpred-plus requires installation of HHblits and its databases, MATLAB/OCTAVE, GAWK and other basic compilers:
 
-### **1**.Installing HHblits and its databases
+### **1**.Installing HHblits(version -- or later) and its databases
 
 HHblits can be installed using package HHsuite available at web link: https://toolkit.tuebingen.mpg.de/sections/search
 
@@ -29,13 +29,13 @@ Alternatively, uniprot20 database can be used, it is available at download page:
 
 Note: Extract the tar file and in “properties.txt’ file in MPP directory, line that identifies the directory path to HHblits database needs to be appropriately edited.
 
-### **2**.Installing MATLAB and LibSVM tool box
+### **2**.Installing MATLAB (version 2015a or later)/OCATVE (version 4.0 or later) and LibSVM tool box (version 3.21 or later)
 
-MoRFpred-plus require MATLAB to be installed. MATLAB is available from math works.
+If using MATLAB package, download and install MATLAB from Mathworks OR if using OCTAVE package, install OCTAVE by command line: sudo apt-get install octave
 
 MoRFpred-plus uses LibSVM tool (Chang and lin 2011)  for classification task, LibSVM package is available at the download page: http://www.csie.ntu.edu.tw/~cjlin.
 
-LibSVM  MATLAB binaries are required to be built using make file and its path to be included in “properties.txt’ file in MPP directory.
+LibSVM  MATLAB\OCTAVE binaries are required to be built using make file and its path to be included in “properties.txt’ file in MPP directory.
 
 ### **3**.Installing other compilers
 
