@@ -15,7 +15,7 @@ To install MoRFpred-plus on UNIX system
 
 MoRFpred-plus requires installation of HHblits and its databases, MATLAB/OCTAVE, GAWK and other basic compilers:
 
-### **1**.Installing HHblits (version -- or later) and its databases
+### **1**.Installing HHblits (version 2.0.16 or later) and its databases
 
 HHblits can be installed using package HHsuite available at web link: https://toolkit.tuebingen.mpg.de/sections/search
 
