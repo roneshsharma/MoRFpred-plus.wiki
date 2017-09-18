@@ -35,7 +35,7 @@ If using MATLAB package, download and install MATLAB from Mathworks OR if using 
 
 MoRFpred-plus uses LibSVM tool (Chang and lin 2011)  for classification task, LibSVM package is available at the download page: http://www.csie.ntu.edu.tw/~cjlin.
 
-LibSVM  MATLAB\OCTAVE binaries are required to be built using make file and its path to be included in “properties.txt’ file in MPP directory.
+LibSVM  MATLAB/OCTAVE binaries are required to be built using make file and its path to be included in “properties.txt’ file in MPP directory.
 
 ### **3**.Installing other compilers
 
