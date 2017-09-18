@@ -1,6 +1,6 @@
 #**MoRFpred-plus predictor**
 
-MoRFpred-plus is available as  a standalone predictor written and tested in C code and MATLAB (see [terms and conditions] (https://github.com/roneshsharma/MoRFpred-plus/wiki/MoRFpred-plus:-Terms-and-Condition) for use). To download MoRFpred-plus as a MATLAB package [please click here](https://github.com/roneshsharma/MoRFpred-plus/raw/master/MPP.tar.gz).
+MoRFpred-plus is available as  a standalone predictor written and tested in C code and MATLAB, see [terms and conditions](https://github.com/roneshsharma/MoRFpred-plus/wiki/MoRFpred-plus:-Terms-and-Condition) for use. To download MoRFpred-plus as a MATLAB package [please click here](https://github.com/roneshsharma/MoRFpred-plus/raw/master/MPP.tar.gz).
 
 MoRFpred-plus is optionally available as a OCTAVE package (open-source package) [please click here to download](). In this package OCTAVE is used instead of MATLAB.
 
