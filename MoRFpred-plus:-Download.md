@@ -2,12 +2,12 @@
 
 MoRFpred-plus is available as  a standalone predictor written and tested in C code and MATLAB, see [terms and conditions](https://github.com/roneshsharma/MoRFpred-plus/wiki/MoRFpred-plus:-Terms-and-Condition) for use. To download MoRFpred-plus as a MATLAB package [please click here](https://github.com/roneshsharma/MoRFpred-plus/raw/master/MPP.tar.gz).
 
-MoRFpred-plus is optionally available as a OCTAVE package (open-source package) [please click here to download](https://github.com/roneshsharma/MoRFpred-plus/raw/master). In this package OCTAVE is used instead of MATLAB.
+MoRFpred-plus is optionally available as a OCTAVE package (open-source package) [please click here to download](https://github.com/roneshsharma/MoRFpred-plus/raw/master/MPP_octave.tar.gz). In this package OCTAVE is used instead of MATLAB.
 
 #**Installation**
 To install MoRFpred-plus on UNIX system
 
--	Unpack:  tar -zxvf MPP.tar.gz
+-	Unpack:  tar -zxvf MPP.tar.gz  (or tar -zxvf MPP_octave.tar.gz if using OCTAVE package)
 -	cd MPP
 -	Compile: make
 
